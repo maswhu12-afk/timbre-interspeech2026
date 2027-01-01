@@ -1,5 +1,7 @@
 # TIMBRE: Layer-Wise Cross-Lingual Speech Emotion Recognition Across 49 Layers and 26 Corpora
 
+Anatoly Marchenko · [Author profile](https://marchenko.autoflux.ru/en.html#about) · [ORCID](https://orcid.org/0009-0001-7028-0461)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20584918.svg)](https://doi.org/10.5281/zenodo.20584918)
 
 Code and data to reproduce the results of the Interspeech 2026 paper *TIMBRE* (#579).
