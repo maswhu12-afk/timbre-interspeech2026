@@ -10,6 +10,18 @@ emotion transfer across 26 corpora (23 languages, 14 families), a 49×26×26
 transfer tensor of 31,850 cross-corpus experiments, and finds the **CRIS layer**
 (Cross-lingual Representational Integration Stratum) at layer 15.
 
+## Explore the results
+
+[Anatoly Marchenko’s interactive TIMBRE explorer](https://marchenko.autoflux.ru/en/research/timbre/#timbre-lab)
+shows the weighted F1 scores from experiment 3. Compare the
+[Thai-SER to EmoDB transfer at layer 35](https://marchenko.autoflux.ru/en/research/timbre/?train=thai&test=emodb&layer=35#timbre-lab)
+with the [reverse direction at layer 15](https://marchenko.autoflux.ru/en/research/timbre/?train=emodb&test=thai&layer=15#timbre-lab).
+These are results for two specific corpora. The language alone does not explain the difference.
+
+The [data and reproducibility section](https://marchenko.autoflux.ru/en.html#research-data)
+links to the CSV and JSON exports. The [API index](https://marchenko.autoflux.ru/api/v1/index.json)
+documents the fields and includes citations and checksums.
+
 ## Quick reproduction (no GPU, seconds)
 
 ```bash
@@ -71,12 +83,21 @@ are human speech (narrators), not synthetic, and are treated as recorded speech 
 
 ## Citation
 
+When using these results, please credit Anatoly Marchenko, cite the
+[original Interspeech paper](https://www.isca-archive.org/interspeech_2026/marchenko26_interspeech.html)
+and link to the [archived data](https://doi.org/10.5281/zenodo.20584918).
+For the derived data, include the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/)
+and indicate any changes.
+
 ```
 @inproceedings{Marchenko2026TIMBRE,
   author    = {Marchenko, Anatoly},
   title     = {{TIMBRE}: Layer-Wise Cross-Lingual Speech Emotion Recognition Across 49 Layers and 26 Corpora},
   booktitle = {Proc. Interspeech},
-  year      = {2026}
+  year      = {2026},
+  pages     = {4685--4689},
+  doi       = {10.21437/Interspeech.2026-579},
+  url       = {https://www.isca-archive.org/interspeech_2026/marchenko26_interspeech.html}
 }
 ```
 
